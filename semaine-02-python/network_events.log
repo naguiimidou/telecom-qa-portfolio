@@ -1,0 +1,6 @@
+2026-12-16 09:00:01 | INFO | eNodeB_Casablanca_01 | Cellule active (RSRP: -85dBm)
+2026-12-16 09:02:15 | WARNING | OLT_Rabat_04 | Attenuation optique elevee (-26.5dBm)
+2026-12-16 09:05:40 | ERROR | MME_Core_01 | Echec attachement S1AP - Cause: Timeout
+2026-12-16 09:10:12 | INFO | eNodeB_Sale_02 | Handover X2 reussi (18ms)
+2026-12-16 09:15:33 | ERROR | OLT_Rabat_04 | Perte de signal ONT_1042 (LOS)
+2026-12-16 09:20:05 | CRITICAL | SGW_Core_02 | Saturation tunnel GTP-U (98%)
